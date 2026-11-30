@@ -1,7 +1,14 @@
 # 📊 ESTADO.md — Estado Dinámico del Proyecto
 > **Uso:** Pegar junto con `CLAUDE.md` al inicio de CADA sesión.
 > **Actualizar este archivo al cerrar cada sesión** (rama activa, último trabajo, blockers, próximo paso).
-> **Última actualización:** 21/11/2026 — Planes & Entitlements v1: Fases 5 a 8 implementadas en `feat/planes-entitlements` (app y web), **sin commit ni push**. M2 a M6 y la Edge Function solo en Sandbox. Avance 107 de 118. Pendiente: `psql` (T003, T073, T099, T110), validación en dispositivo de Fases 5 a 7 (T111) y Rollout (Fase 9). Detalle en `TASKS.md`.
+> **Última actualización:** 26/11/2026 — **1.1.0 (vc 5) publicada en Producción.** Planes & Entitlements v1 ya está en `main` (merge `0276e42`, bump de versión `df8d1c3`). Detalle en el punto 16.
+>
+> 16. **Publicación de la 1.1.0 en Producción** (sesión 26/11):
+>     - **Antes:** la ficha pública mostraba la **1.0.3** (publicada el 18/11 y en vivo desde el 19/11). En Play Console, Resumen de publicación tenía **Producción → `5 (1.1.0)` → "Iniciar lanzamiento completo"** en "Cambios listos para publicarse", o sea que Google ya la había aprobado. La publicación gestionada estaba frenando la salida.
+>     - **Acción:** se pulsó **"Publicar 1 cambio"** y se confirmó (Google advierte que no se puede deshacer). Ahora la consola marca la **última publicación el 26/11/2026** y no quedan cambios pendientes. Google indica que suele verse en Play en menos de 1 h.
+>     - **Pendiente:** confirmar que la ficha pública (`Información de la aplicación` → Versión) muestre la 1.1.0.
+>
+> **Actualización anterior (21/11/2026):** Planes & Entitlements v1: Fases 5 a 8 implementadas en `feat/planes-entitlements` (app y web), **sin commit ni push**. M2 a M6 y la Edge Function solo en Sandbox. Avance 107 de 118. Pendiente: `psql` (T003, T073, T099, T110), validación en dispositivo de Fases 5 a 7 (T111) y Rollout (Fase 9). Detalle en `TASKS.md`.
 >
 > **Actualización anterior (18/11/2026):** Fix de páginas de 16 KB (CameraX 1.3.4 → 1.4.2) mergeado a `main` (`cd98503`, **sin push**), validado en Samsung S25 FE (login, Dashboard, escáner, linterna). AAB 1.0.3 regenerado desde `main` y **publicado en Prueba interna** como **4 (1.0.3)** el 18/11 22:42. Prueba cerrada sigue en 3 (1.0.2).
 >
@@ -61,7 +68,9 @@
 
 Sin rama activa — `feat/cambio-applicationId-play-store`, `fix/mensaje-error-sin-conexion` (16/08) y `fix/quitar-permiso-media` (03/10) ya están mergeadas a `main`. Siguen existiendo como ramas locales sin borrar; se pueden eliminar cuando se confirme que no hace falta volver a ellas.
 
-**Estado de publicación (26/10):** `main` en versión **4 / "1.0.3"** (solo cambia el link del dashboard), AAB generado pero **no subido**; en Play sigue publicada la **3 / "1.0.2"**. Detalle 03/10: Prueba interna: 1.0.2 activa, instalada vía Play en el Moto G60. Prueba cerrada: 1.0.2 **en revisión de Google** (hasta ~7 días). **Pendiente:** (1) cuando se apruebe, que cada tester acepte la invitación de la prueba **cerrada** (enlace distinto al de la interna, aparece en su pestaña Testers); (2) juntar ≥12 testers inscritos y mantenerlos 14 días seguidos; (3) validar en el Moto G60 "Reportar problema → adjuntar imagen" con la 1.0.2 — ver punto 13.
+**Estado de publicación (26/11):** Producción en **5 / "1.1.0"**, publicada el 26/11/2026 (antes estaba la 4 / "1.0.3"). Solo Chile, lanzamiento completo, con publicación gestionada activada. Ver el punto 16.
+
+**Estado de publicación anterior (26/10):** `main` en versión **4 / "1.0.3"** (solo cambia el link del dashboard), AAB generado pero **no subido**; en Play sigue publicada la **3 / "1.0.2"**. Detalle 03/10: Prueba interna: 1.0.2 activa, instalada vía Play en el Moto G60. Prueba cerrada: 1.0.2 **en revisión de Google** (hasta ~7 días). **Pendiente:** (1) cuando se apruebe, que cada tester acepte la invitación de la prueba **cerrada** (enlace distinto al de la interna, aparece en su pestaña Testers); (2) juntar ≥12 testers inscritos y mantenerlos 14 días seguidos; (3) validar en el Moto G60 "Reportar problema → adjuntar imagen" con la 1.0.2 — ver punto 13.
 
 Única feature con diseño abierto (no una rama activa): **Proveedores UI** — ver `🗺️ FEATURES FUTURAS / PENDIENTES`.
 
