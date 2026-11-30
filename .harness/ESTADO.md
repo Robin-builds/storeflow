@@ -1,7 +1,15 @@
 # 📊 ESTADO.md — Estado Dinámico del Proyecto
 > **Uso:** Pegar junto con `CLAUDE.md` al inicio de CADA sesión.
 > **Actualizar este archivo al cerrar cada sesión** (rama activa, último trabajo, blockers, próximo paso).
-> **Última actualización:** 26/11/2026 — **1.1.0 (vc 5) publicada en Producción.** Planes & Entitlements v1 ya está en `main` (merge `0276e42`, bump de versión `df8d1c3`). Detalle en el punto 16.
+> **Última actualización:** 30/11/2026 — **Rebrand StoreFlow → Almacea (app Android)** implementado en `feat/rebrand-almacea` (spec `specs/003-rebrand-almacea/`), **sin push ni merge**. Detalle en el punto 17.
+>
+> 17. **Rebrand Almacea** (sesión 30/11):
+>     - **Hecho:** todo texto visible dice "Almacea": `app_name`, wordmark del login, wordmark bicolor del Dashboard (`ALMA` cian + `CEA` naranja, reemplaza `STORE`+`FLOW`), encabezado `ALMACEA` del Dashboard y ~20 literales en 11 pantallas. Versión **6 / 1.2.0**. Los identificadores internos se mantienen: `applicationId cl.storeflow.app`, paquete `cl.storeflow.warehouse`, `storeflow.db`, `storeflow_datastore`, `WORK_NAME`. No hay migración.
+>     - **Tests nuevos (`pre-push`):** `MarcaAlmaceaTest` (sin "StoreFlow" en los literales de `ui/**` ni en `strings.xml`, `app_name`, wordmark) e `IdentidadCongeladaTest` (nombres de almacenamiento, `applicationId`, `versionCode > 5`). Hay que subir la constante `ULTIMO_VERSION_CODE_PRODUCCION` al publicar.
+>     - **Pendiente del dueño:** validación en dispositivo (recorrido visual + upgrade real sobre vc 5, quickstart, pasos 3-4); Play Console: nombre de la ficha, **gráfico destacado nuevo** (el actual dice "StoreFlow") y capturas; revisar si el PDF `res/raw/guia_storeflow.pdf` dice "StoreFlow" (no hay fuente en el repo); confirmar la división `ALMA`/`CEA` del wordmark bicolor.
+>     - **Hallazgos reportados, sin corregir:** voseo "ingresás" en `ProductosListScreen.kt:733`; `v1.0` escrito a mano en `ReportarErrorScreen.kt:268`; la URL `storeflow-dashboard-bice.vercel.app` queda visible en Configuración (web fuera de alcance); correos de Supabase sin revisar (spec A-3); FR-006 no aplica porque la app no tiene notificaciones.
+>
+> **Actualización anterior (26/11/2026):** **1.1.0 (vc 5) publicada en Producción.** Planes & Entitlements v1 ya está en `main` (merge `0276e42`, bump de versión `df8d1c3`). Detalle en el punto 16.
 >
 > 16. **Publicación de la 1.1.0 en Producción** (sesión 26/11):
 >     - **Antes:** la ficha pública mostraba la **1.0.3** (publicada el 18/11 y en vivo desde el 19/11). En Play Console, Resumen de publicación tenía **Producción → `5 (1.1.0)` → "Iniciar lanzamiento completo"** en "Cambios listos para publicarse", o sea que Google ya la había aprobado. La publicación gestionada estaba frenando la salida.
