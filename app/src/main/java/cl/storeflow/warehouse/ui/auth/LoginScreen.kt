@@ -43,7 +43,7 @@ fun LoginScreen(
         Spacer(modifier = Modifier.weight(0.38f))
 
         Text(
-            text = "StoreFlow",
+            text = "Almacea",
             style = MaterialTheme.typography.headlineLarge
         )
 

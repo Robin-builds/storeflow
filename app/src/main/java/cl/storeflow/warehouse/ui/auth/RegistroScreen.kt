@@ -53,7 +53,7 @@ fun RegistroScreen(
         Spacer(modifier = Modifier.height(8.dp))
 
         Text(
-            text = "Crea tu cuenta en StoreFlow",
+            text = "Crea tu cuenta en Almacea",
             style = MaterialTheme.typography.bodyMedium,
             color = MaterialTheme.colorScheme.onSurfaceVariant
         )
