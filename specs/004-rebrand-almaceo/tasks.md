@@ -103,7 +103,7 @@ la versión 1 / "1.0.0".
   - Los tests de `storeflow.db`, `storeflow_datastore` y `WORK_NAME` **no cambian**.
   Confirmar que `applicationId no cambia` **falla** antes de T017.
 - [X] T017 [US2] `app/build.gradle.kts`: `applicationId = "cl.almaceo.app"`, `versionCode = 1`, `versionName = "1.0.0"` (FR-001, FR-008). **No** tocar `namespace`, el sufijo `.sandbox` ni los `buildConfigField`
-- [ ] T018 [US2] Correr `./gradlew testDebugUnitTest` (verde) y `./gradlew assembleDebug assembleSandbox` (compila con los `google-services.json` nuevos). Instalar con `./gradlew installDebug installSandbox` y verificar con `adb shell pm list packages` que aparecen `package:cl.almaceo.app` y `package:cl.almaceo.app.sandbox` (SC-001, SC-005)
+- [X] T018 [US2] Correr `./gradlew testDebugUnitTest` (verde) y `./gradlew assembleDebug assembleSandbox` (compila con los `google-services.json` nuevos). Instalar con `./gradlew installDebug installSandbox` y verificar con `adb shell pm list packages` que aparecen `package:cl.almaceo.app` y `package:cl.almaceo.app.sandbox` (SC-001, SC-005)
 
 **Checkpoint**: commit `feat(release): publish as new app cl.almaceo.app (versionCode 1)`.
 
@@ -114,7 +114,7 @@ la versión 1 / "1.0.0".
 **Purpose**: confirmación del dueño antes de generar el AAB y tocar Play. Cubre US1 y US2.
 **Bloquea la Phase 6 en adelante.**
 
-- [ ] T019 Validación en dispositivo según el quickstart, paso 2, con el build `cl.almaceo.app`. Verificar a la vista el nombre bajo el ícono, el wordmark del login, los wordmarks del Dashboard (`ALMACEO`, `ALMA` cian + `CEO` naranja), el onboarding, Configuración → Guía rápida y el texto compartido de inventario y alertas. Iniciar sesión y confirmar que sincroniza los datos de la empresa (FR-010). Verificar también que el sandbox aparece como "Almaceo Sandbox" (`cl.almaceo.app.sandbox`) y apunta a Supabase Sandbox. **Esperar la confirmación del dueño**
+- [X] T019 Validación en dispositivo según el quickstart, paso 2, con el build `cl.almaceo.app`. Verificar a la vista el nombre bajo el ícono, el wordmark del login, los wordmarks del Dashboard (`ALMACEO`, `ALMA` cian + `CEO` naranja), el onboarding, Configuración → Guía rápida y el texto compartido de inventario y alertas. Iniciar sesión y confirmar que sincroniza los datos de la empresa (FR-010). Verificar también que el sandbox aparece como "Almaceo Sandbox" (`cl.almaceo.app.sandbox`) y apunta a Supabase Sandbox. **Esperar la confirmación del dueño**
 - [ ] T020 **(MANUAL — dueño)** En el dispositivo, abrir Configuración → Guía rápida y revisar si el contenido de `app/src/main/res/raw/guia_storeflow.pdf` dice "StoreFlow" o "Almacea". Si lo dice, el dueño entrega un PDF corregido y se reemplaza el archivo **con el mismo nombre de recurso** (`guia_storeflow` es un identificador interno, research R-2) (FR-003)
 
 **Checkpoint**: el dueño confirmó el build en el dispositivo.
