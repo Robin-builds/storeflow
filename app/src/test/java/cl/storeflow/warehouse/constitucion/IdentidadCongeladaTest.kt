@@ -10,18 +10,21 @@ import org.junit.Test
 import java.io.File
 
 /**
- * Identificadores que el rebrand a Almacea NO cambia (specs/003-rebrand-almacea, contrato C-2).
+ * Identidad de la app Almaceo (specs/004-rebrand-almaceo, contrato C-2).
  *
- * Si cambian, una actualización pierde los datos locales o duplica la sincronización
- * (FR-008), o Play trata la app como otra distinta (FR-004).
+ * El applicationId define la ficha de Play (FR-001). Los nombres de almacenamiento se fijan
+ * para que las actualizaciones futuras no pierdan datos locales ni dupliquen la sincronización.
  */
 class IdentidadCongeladaTest {
 
     private val raiz: File = listOf(File("."), File(".."))
         .first { File(it, "gradle/libs.versions.toml").isFile }
 
-    /** Actualizar al publicar cada versión en Producción (mismo commit que .harness/ESTADO.md). */
-    private val ULTIMO_VERSION_CODE_PRODUCCION = 5
+    /**
+     * Almaceo aún sin versiones en Producción; actualizar al publicar
+     * (mismo commit que .harness/ESTADO.md).
+     */
+    private val ULTIMO_VERSION_CODE_PRODUCCION = 0
 
     @Test
     fun `nombre de la base local no cambia`() {
@@ -45,7 +48,7 @@ class IdentidadCongeladaTest {
 
     @Test
     fun `applicationId no cambia`() {
-        assertEquals("cl.storeflow.app", BuildConfig.APPLICATION_ID)
+        assertEquals("cl.almaceo.app", BuildConfig.APPLICATION_ID)
     }
 
     @Test

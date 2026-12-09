@@ -94,15 +94,15 @@ la versión 1 / "1.0.0".
 
 **Independent Test**: `IdentidadCongeladaTest` en verde, más `adb shell pm list packages` → `package:cl.almaceo.app`.
 
-- [ ] T014 [US2] **(MANUAL — dueño)** En la consola de Firebase, proyecto `storeflow-8bf78`, agregar las apps Android `cl.almaceo.app` y `cl.almaceo.app.sandbox`, y descargar sus dos `google-services.json` (research R-3). **Bloquea T017**: sin esto, el build falla
-- [ ] T015 [US2] Reemplazar `app/google-services.json` y `app/src/sandbox/google-services.json` por los descargados en T014. Verificar que `"package_name"` sea `cl.almaceo.app` y `cl.almaceo.app.sandbox`, respectivamente
-- [ ] T016 [US2] Test primero, en `…/constitucion/IdentidadCongeladaTest.kt` (contrato C-2):
+- [X] T014 [US2] **(MANUAL — dueño)** En la consola de Firebase, proyecto `storeflow-8bf78`, agregar las apps Android `cl.almaceo.app` y `cl.almaceo.app.sandbox`, y descargar sus dos `google-services.json` (research R-3). **Bloquea T017**: sin esto, el build falla
+- [X] T015 [US2] Reemplazar `app/google-services.json` y `app/src/sandbox/google-services.json` por los descargados en T014. Verificar que `"package_name"` sea `cl.almaceo.app` y `cl.almaceo.app.sandbox`, respectivamente
+- [X] T016 [US2] Test primero, en `…/constitucion/IdentidadCongeladaTest.kt` (contrato C-2):
   - KDoc: "Identidad de la app Almaceo (specs/004-rebrand-almaceo, contrato C-2)". Los nombres de almacenamiento se fijan para que las actualizaciones futuras no pierdan datos.
   - `applicationId no cambia`: esperar `"cl.almaceo.app"`.
   - `ULTIMO_VERSION_CODE_PRODUCCION = 0`, con el comentario "Almaceo aún sin versiones en Producción; actualizar al publicar".
   - Los tests de `storeflow.db`, `storeflow_datastore` y `WORK_NAME` **no cambian**.
   Confirmar que `applicationId no cambia` **falla** antes de T017.
-- [ ] T017 [US2] `app/build.gradle.kts`: `applicationId = "cl.almaceo.app"`, `versionCode = 1`, `versionName = "1.0.0"` (FR-001, FR-008). **No** tocar `namespace`, el sufijo `.sandbox` ni los `buildConfigField`
+- [X] T017 [US2] `app/build.gradle.kts`: `applicationId = "cl.almaceo.app"`, `versionCode = 1`, `versionName = "1.0.0"` (FR-001, FR-008). **No** tocar `namespace`, el sufijo `.sandbox` ni los `buildConfigField`
 - [ ] T018 [US2] Correr `./gradlew testDebugUnitTest` (verde) y `./gradlew assembleDebug assembleSandbox` (compila con los `google-services.json` nuevos). Instalar con `./gradlew installDebug installSandbox` y verificar con `adb shell pm list packages` que aparecen `package:cl.almaceo.app` y `package:cl.almaceo.app.sandbox` (SC-001, SC-005)
 
 **Checkpoint**: commit `feat(release): publish as new app cl.almaceo.app (versionCode 1)`.
