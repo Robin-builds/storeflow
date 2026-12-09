@@ -20,7 +20,7 @@ import cl.storeflow.warehouse.domain.model.MomentosAviso
 
 private data class TextoAviso(val titulo: String, val detalle: String)
 
-private const val PARA_RECUPERAR = "Para recuperar tu plan, contacta a StoreFlow."
+private const val PARA_RECUPERAR = "Para recuperar tu plan, contacta a Almaceo."
 
 // Informa el estado del plan, sin precios, enlaces ni llamados a comprar (FR-027).
 private fun textoAviso(momento: String): TextoAviso? = when (momento) {

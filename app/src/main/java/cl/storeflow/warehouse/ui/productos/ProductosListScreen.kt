@@ -680,7 +680,7 @@ private fun ProductoFormDialog(
                                     "aparecerá en las alertas del dashboard.",
                                 ejemplo = "Si vendes Coca-Cola y no quieres quedarte con menos de 24 " +
                                     "unidades, pon stock mínimo = 24. Cuando queden 23 o menos, " +
-                                    "StoreFlow te avisará."
+                                    "Almaceo te avisará."
                             )
                         },
                         modifier = Modifier.weight(1f)
@@ -730,7 +730,7 @@ private fun ProductoFormDialog(
                                 "porque compras distintas del mismo producto pueden vencer en fechas " +
                                 "distintas.",
                             ejemplo = "Activás \"Es perecedero\" en Yogurt y guardás el producto. Después " +
-                                "vas a Movimientos → Entrada, ingresás 20 unidades, y ahí StoreFlow te " +
+                                "vas a Movimientos → Entrada, ingresás 20 unidades, y ahí Almaceo te " +
                                 "pide la fecha de vencimiento de esa partida. En la salida, el sistema " +
                                 "descuenta automáticamente del lote que vence primero (FEFO)."
                         )
@@ -806,7 +806,7 @@ private fun ProductoFormDialog(
 private fun generarTextoInventario(productos: List<Producto>, bodegaNombre: String): String {
     val fecha = SimpleDateFormat("dd/MM/yyyy HH:mm", Locale.getDefault()).format(Date())
     return buildString {
-        appendLine("📦 *Inventario completo — StoreFlow*")
+        appendLine("📦 *Inventario completo — Almaceo*")
         if (bodegaNombre.isNotBlank()) appendLine("Bodega: $bodegaNombre")
         appendLine(fecha)
         appendLine()

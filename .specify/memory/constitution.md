@@ -1,6 +1,7 @@
 <!--
 Sync Impact Report
-- Versión: 1.1.0 → 1.2.0 (MINOR: nueva sección "Alcance de los cambios: solo lo solicitado")
+- Versión: 1.2.0 → 1.2.1 (PATCH: sección "Ambientes", nombre y package del build sandbox → "Almaceo Sandbox" / `cl.almaceo.app.sandbox`, spec 004)
+- Anterior: 1.1.0 → 1.2.0 (MINOR: nueva sección "Alcance de los cambios: solo lo solicitado")
 - Principios creados: I Stock derivado, II Historial inmutable, III Aislamiento entre empresas,
   IV Montos en CLP enteros, V Identidad global de registros
 - Secciones agregadas: Convenciones, Puertas de calidad, Decisiones fuera de la constitución,
@@ -12,7 +13,7 @@ Sync Impact Report
 
 # Constitución — StoreFlow (Android)
 
-**Versión**: 1.2.0 | **Ratificada**: 2026-11-20 | **Última enmienda**: 2026-11-20
+**Versión**: 1.2.1 | **Ratificada**: 2026-11-20 | **Última enmienda**: 2026-12-09
 
 ## Fallo capital
 
@@ -167,8 +168,8 @@ con el servidor. Las PK son UUID generados en el cliente. Única excepción:
     `STOREFLOW_SANDBOX_DB_URL` y `STOREFLOW_PROD_DB_URL`.
   - Cuando la promoción la hace un agente vía MCP, sigue los mismos 6 pasos del script y
     pide confirmación explícita antes del paso 5.
-  - App: el build `sandbox` (`gradlew installSandbox`) instala "StoreFlow Sandbox"
-    (`cl.storeflow.app.sandbox`), que apunta solo al proyecto Sandbox.
+  - App: el build `sandbox` (`gradlew installSandbox`) instala "Almaceo Sandbox"
+    (`cl.almaceo.app.sandbox`), que apunta solo al proyecto Sandbox.
 
 ## Puertas de calidad previas al merge a `main`
 
@@ -260,3 +261,4 @@ configuración, documentación, dependencias y servicios externos.
 | 1.0.0 | 2026-11-20 | Ratificación inicial a partir de auditoría código ↔ doc ↔ base en vivo. |
 | 1.1.0 | 2026-11-20 | Se agrega la sección "Ambientes: Sandbox → Producción" (NO NEGOCIABLE) y la puerta 0. Cierre de D1 y D2, decisión de D3 (borrado lógico), avance de D4 y D5, nueva deuda D10. |
 | 1.2.0 | 2026-11-20 | Se agrega la sección "Alcance de los cambios: solo lo solicitado" (NO NEGOCIABLE), a pedido del dueño. |
+| 1.2.1 | 2026-12-09 | PATCH: el build sandbox pasa a "Almaceo Sandbox" (`cl.almaceo.app.sandbox`) por el rebrand de la spec 004. Sin cambio de reglas. |

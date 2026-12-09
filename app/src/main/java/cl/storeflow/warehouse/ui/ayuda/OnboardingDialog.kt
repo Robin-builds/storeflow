@@ -34,7 +34,7 @@ fun OnboardingDialog(ayudaViewModel: AyudaViewModel = hiltViewModel()) {
         },
         title = {
             Text(
-                text = "¡Bienvenido a StoreFlow!",
+                text = "¡Bienvenido a Almaceo!",
                 style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.Bold)
             )
         },

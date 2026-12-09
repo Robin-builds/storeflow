@@ -7,6 +7,25 @@
   "client": [
     {
       "client_info": {
+        "mobilesdk_app_id": "1:45458960087:android:cb5c1deffad0032fb80a92",
+        "android_client_info": {
+          "package_name": "cl.almaceo.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCZJN4xzIdrHwVCs_y6zfuQRLF9E3_M474"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
         "mobilesdk_app_id": "1:45458960087:android:05636119aec34178b80a92",
         "android_client_info": {
           "package_name": "cl.storeflow.app"
