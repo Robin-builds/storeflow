@@ -115,7 +115,7 @@ la versión 1 / "1.0.0".
 **Bloquea la Phase 6 en adelante.**
 
 - [X] T019 Validación en dispositivo según el quickstart, paso 2, con el build `cl.almaceo.app`. Verificar a la vista el nombre bajo el ícono, el wordmark del login, los wordmarks del Dashboard (`ALMACEO`, `ALMA` cian + `CEO` naranja), el onboarding, Configuración → Guía rápida y el texto compartido de inventario y alertas. Iniciar sesión y confirmar que sincroniza los datos de la empresa (FR-010). Verificar también que el sandbox aparece como "Almaceo Sandbox" (`cl.almaceo.app.sandbox`) y apunta a Supabase Sandbox. **Esperar la confirmación del dueño**
-- [ ] T020 **(MANUAL — dueño)** En el dispositivo, abrir Configuración → Guía rápida y revisar si el contenido de `app/src/main/res/raw/guia_storeflow.pdf` dice "StoreFlow" o "Almacea". Si lo dice, el dueño entrega un PDF corregido y se reemplaza el archivo **con el mismo nombre de recurso** (`guia_storeflow` es un identificador interno, research R-2) (FR-003)
+- [X] T020 **(MANUAL — dueño)** En el dispositivo, abrir Configuración → Guía rápida y revisar si el contenido de `app/src/main/res/raw/guia_storeflow.pdf` dice "StoreFlow" o "Almacea". Si lo dice, el dueño entrega un PDF corregido y se reemplaza el archivo **con el mismo nombre de recurso** (`guia_storeflow` es un identificador interno, research R-2) (FR-003)
 
 **Checkpoint**: el dueño confirmó el build en el dispositivo.
 
