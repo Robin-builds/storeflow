@@ -1,4 +1,4 @@
-<h1 align="center">StoreFlow</h1>
+<h1 align="center">Almaceo</h1>
 
 <p align="center">
   <strong>Sistema de gestión de inventario para PYMEs chilenas</strong><br/>
@@ -15,9 +15,9 @@
 
 ---
 
-## ¿Qué es StoreFlow?
+## ¿Qué es Almaceo?
 
-StoreFlow es un Micro-SaaS de inventario diseñado para el segmento PYME chileno — negocios que hoy gestionan su stock en cuadernos, planillas Excel o sistemas legacy que no se integran con nada.
+Almaceo es un Micro-SaaS de inventario diseñado para el segmento PYME chileno — negocios que hoy gestionan su stock en cuadernos, planillas Excel o sistemas legacy que no se integran con nada.
 
 **Propuesta de valor concreta:**
 - Control de stock en tiempo real desde el celular, sin necesidad de conexión a internet
@@ -126,7 +126,7 @@ RLS habilitado en todas las tablas. Ninguna consulta Kotlin filtra por `empresa_
 
 La app se distribuye **gratis** en Google Play. Modelo previsto: **freemium** con suscripciones in-app (Google Play Billing).
 
-Canal principal: **contadores** que gestionan 20–50 clientes PYME y **distribuidores** cuyos clientes también usan StoreFlow (efecto de red bilateral → switching costs altos).
+Canal principal: **contadores** que gestionan 20–50 clientes PYME y **distribuidores** cuyos clientes también usan Almaceo (efecto de red bilateral → switching costs altos).
 
 Potencial de subsidio del Estado vía programas **SERCOTEC / CORFO** que cubren hasta el 70% del costo de suscripción para PYMEs elegibles.
 

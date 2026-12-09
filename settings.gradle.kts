@@ -19,6 +19,6 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "StoreFlow.v.0.0"
+rootProject.name = "Almaceo"
 include(":app")
  
