@@ -10,7 +10,7 @@ import java.io.File
 
 fun abrirGuiaPdf(context: Context) {
     try {
-        val archivo = File(context.cacheDir, "Almacea_Guia_Rapida.pdf")
+        val archivo = File(context.cacheDir, "Almaceo_Guia_Rapida.pdf")
         context.resources.openRawResource(R.raw.guia_storeflow).use { input ->
             archivo.outputStream().use { output -> input.copyTo(output) }
         }

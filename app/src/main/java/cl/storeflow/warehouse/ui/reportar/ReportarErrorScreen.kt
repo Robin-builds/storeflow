@@ -258,14 +258,14 @@ private fun verificarPermisoGaleria(context: Context): Boolean {
 
 private fun compartir(context: Context, imagenes: List<Uri>, descripcion: String) {
     val texto = buildString {
-        appendLine("*Reporte de problema — Almacea*")
+        appendLine("*Reporte de problema — Almaceo*")
         appendLine()
         if (descripcion.isNotBlank()) {
             appendLine("*¿Qué estaba pasando?*")
             appendLine(descripcion.trim())
             appendLine()
         }
-        append("_Almacea v1.0 · Android ${Build.VERSION.RELEASE} · ${Build.MODEL}_")
+        append("_Almaceo v1.0 · Android ${Build.VERSION.RELEASE} · ${Build.MODEL}_")
     }
 
     val intent: Intent = if (imagenes.isNotEmpty()) {

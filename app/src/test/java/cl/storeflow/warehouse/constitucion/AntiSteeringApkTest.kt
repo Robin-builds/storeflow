@@ -57,7 +57,7 @@ class AntiSteeringApkTest {
 
         listOf(
             "Suscripción activa",
-            "Para recuperar tu plan, contacta a Almacea.",
+            "Para recuperar tu plan, contacta a Almaceo.",
             "Tu período de prueba termina en 7 días"
         ).forEach { assertEquals("Falso positivo: $it", emptyList<String>(), terminosEn(it)) }
     }

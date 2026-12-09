@@ -139,7 +139,7 @@ private fun generarTextoAlertas(
 ): String {
     val fecha = SimpleDateFormat("dd/MM/yyyy HH:mm", Locale.getDefault()).format(Date())
     return buildString {
-        appendLine("⚠️ *Alertas — Almacea*")
+        appendLine("⚠️ *Alertas — Almaceo*")
         if (bodegaNombre.isNotBlank()) appendLine("Bodega: $bodegaNombre")
         appendLine(fecha)
         if (proximosAVencer.isNotEmpty()) {

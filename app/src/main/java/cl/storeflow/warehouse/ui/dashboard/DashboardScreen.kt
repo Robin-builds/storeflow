@@ -152,7 +152,7 @@ fun DashboardScreen(
                         Box {
                             // Contorno blanco delgado: mismo texto dibujado solo con trazo, detrás del relleno
                             Text(
-                                text = "ALMACEA",
+                                text = "ALMACEO",
                                 style = estiloWordmark.copy(
                                     color = Color.White,
                                     drawStyle = Stroke(
@@ -164,7 +164,7 @@ fun DashboardScreen(
                             Text(
                                 text = buildAnnotatedString {
                                     withStyle(SpanStyle(color = ColorAcentoCian)) { append("ALMA") }
-                                    withStyle(SpanStyle(color = ColorAcentoNaranja)) { append("CEA") }
+                                    withStyle(SpanStyle(color = ColorAcentoNaranja)) { append("CEO") }
                                 },
                                 style = estiloWordmark
                             )
@@ -382,7 +382,7 @@ fun DashboardScreen(
                                 onClick = onIrAUsuarios,
                                 ayudaTitulo = "Usuarios",
                                 ayudaExplicacion = "Aquí gestionas las personas que tienen acceso a la " +
-                                    "empresa en Almacea. Cada usuario tiene un email, nombre y un rol que " +
+                                    "empresa en Almaceo. Cada usuario tiene un email, nombre y un rol que " +
                                     "define qué puede hacer.\n\n" +
                                     "• Administrador: acceso completo. Puede crear y eliminar productos, " +
                                     "bodegas, usuarios, configurar especificaciones y ver reportes.\n\n" +

@@ -35,8 +35,8 @@ implementa no las ejecuta: las pide y espera la confirmación.
 
 **Purpose**: rama y línea base. El módulo `app` ya existe.
 
-- [ ] T001 Crear la rama `feat/rebrand-almaceo` desde el HEAD actual, que ya contiene el rebrand 003 (commit `a161df0`), y verificar que `git config core.hooksPath` devuelva `.githooks` (si no, ejecutar `git config core.hooksPath .githooks`)
-- [ ] T002 Correr `./gradlew testDebugUnitTest` sin cambios y registrar que está en verde (línea base)
+- [X] T001 Crear la rama `feat/rebrand-almaceo` desde el HEAD actual, que ya contiene el rebrand 003 (commit `a161df0`), y verificar que `git config core.hooksPath` devuelva `.githooks` (si no, ejecutar `git config core.hooksPath .githooks`)
+- [X] T002 Correr `./gradlew testDebugUnitTest` sin cambios y registrar que está en verde (línea base)
 
 ---
 
@@ -58,7 +58,7 @@ visible dice StoreFlow, StockFlow ni Almacea (salvo la excepción de la URL del 
 
 ### Tests for User Story 1 (escribir primero; deben FALLAR antes de T005)
 
-- [ ] T003 [US1] Renombrar con `git mv` `…/constitucion/MarcaAlmaceaTest.kt` → `…/constitucion/MarcaAlmaceoTest.kt` (clase `MarcaAlmaceoTest`) y ajustarlo al contrato C-1 de `contracts/marca.md`:
+- [X] T003 [US1] Renombrar con `git mv` `…/constitucion/MarcaAlmaceaTest.kt` → `…/constitucion/MarcaAlmaceoTest.kt` (clase `MarcaAlmaceoTest`) y ajustarlo al contrato C-1 de `contracts/marca.md`:
   1. KDoc: "Rebrand → Almaceo (specs/004-rebrand-almaceo, contrato C-1)".
   2. `marcaVieja` = `Regex("""store\s*flow|stock\s*flow|almacea""", RegexOption.IGNORE_CASE)`.
   3. `esMitadDeMarca`: literal recortado igual (sin distinguir mayúsculas) a `store`, `flow` o `cea`. Actualizar el comentario: mitades de wordmark bicolor viejas.
@@ -69,19 +69,19 @@ visible dice StoreFlow, StockFlow ni Almacea (salvo la excepción de la URL del 
   8. El test del manifest (`android:label="@string/app_name"`) queda igual.
   9. `stringsXml()` recorre `app/src/*/res/values*` (todos los source sets, no solo `main`). **Nuevo** test `nombre del sandbox es Almaceo Sandbox`: `app_name` de `app/src/sandbox/res/values/strings.xml` == `"Almaceo Sandbox"`.
   Correrlo y confirmar que **falla** (hoy los textos dicen "Almacea" y el sandbox "StoreFlow Sandbox").
-- [ ] T004 [P] [US1] En `…/constitucion/AntiSteeringApkTest.kt:60`, cambiar el caso negativo `"Para recuperar tu plan, contacta a Almacea."` por `"Para recuperar tu plan, contacta a Almaceo."` (dato de prueba; el criterio no cambia)
+- [X] T004 [P] [US1] En `…/constitucion/AntiSteeringApkTest.kt:60`, cambiar el caso negativo `"Para recuperar tu plan, contacta a Almacea."` por `"Para recuperar tu plan, contacta a Almaceo."` (dato de prueba; el criterio no cambia)
 
 ### Implementation for User Story 1
 
-- [ ] T005 [P] [US1] `app/src/main/res/values/strings.xml`: `app_name` → `Almaceo` (FR-002)
-- [ ] T006 [P] [US1] `app/src/sandbox/res/values/strings.xml`: `app_name` "StoreFlow Sandbox" → "Almaceo Sandbox" (FR-002, FR-003)
-- [ ] T007 [P] [US1] `…/warehouse/ui/auth/LoginScreen.kt:46`: wordmark `"Almacea"` → `"Almaceo"` (FR-004)
-- [ ] T008 [P] [US1] `…/warehouse/ui/dashboard/DashboardScreen.kt`: línea 155 `"ALMACEA"` → `"ALMACEO"`; líneas 166-167 `append("ALMA")` (cian) se mantiene y `append("CEA")` (naranja) → `append("CEO")`. Los colores y el estilo no cambian (S-5). Línea 385: "empresa en Almacea" → "empresa en Almaceo" (FR-004, FR-003)
-- [ ] T009 [P] [US1] `…/warehouse/ui/auth/RegistroScreen.kt:56` ("Crea tu cuenta en Almaceo"), `…/warehouse/ui/ayuda/OnboardingDialog.kt:37` ("¡Bienvenido a Almaceo!") y `…/warehouse/ui/ayuda/GuiaPdf.kt:13` (archivo `"Almaceo_Guia_Rapida.pdf"`) (FR-003)
-- [ ] T010 [P] [US1] `…/warehouse/ui/configuracion/ConfiguracionScreen.kt` líneas 146, 163, 178 y 225: "Almacea" → "Almaceo". **No** tocar `DASHBOARD_URL` (línea 51, excepción de FR-003) (FR-003)
-- [ ] T011 [P] [US1] `…/warehouse/ui/movimientos/MovimientosScreen.kt` (líneas 419, 423) y `…/warehouse/ui/productos/ProductosListScreen.kt` (líneas 683, 733, 809): "Almacea" → "Almaceo" (FR-003)
-- [ ] T012 [P] [US1] `…/warehouse/ui/alertas/AlertasScreen.kt:142`, `…/warehouse/ui/reportar/ReportarErrorScreen.kt` (líneas 261, 268) y `…/warehouse/ui/plan/AvisoPlanBanner.kt:23`: "Almacea" → "Almaceo" (FR-003)
-- [ ] T013 [US1] Correr `./gradlew testDebugUnitTest --tests "cl.storeflow.warehouse.constitucion.*"` → verde. Además, `git grep -n -i "almacea" -- app/src` debe devolver 0 resultados fuera de `app/src/test` (SC-002, SC-003)
+- [X] T005 [P] [US1] `app/src/main/res/values/strings.xml`: `app_name` → `Almaceo` (FR-002)
+- [X] T006 [P] [US1] `app/src/sandbox/res/values/strings.xml`: `app_name` "StoreFlow Sandbox" → "Almaceo Sandbox" (FR-002, FR-003)
+- [X] T007 [P] [US1] `…/warehouse/ui/auth/LoginScreen.kt:46`: wordmark `"Almacea"` → `"Almaceo"` (FR-004)
+- [X] T008 [P] [US1] `…/warehouse/ui/dashboard/DashboardScreen.kt`: línea 155 `"ALMACEA"` → `"ALMACEO"`; líneas 166-167 `append("ALMA")` (cian) se mantiene y `append("CEA")` (naranja) → `append("CEO")`. Los colores y el estilo no cambian (S-5). Línea 385: "empresa en Almacea" → "empresa en Almaceo" (FR-004, FR-003)
+- [X] T009 [P] [US1] `…/warehouse/ui/auth/RegistroScreen.kt:56` ("Crea tu cuenta en Almaceo"), `…/warehouse/ui/ayuda/OnboardingDialog.kt:37` ("¡Bienvenido a Almaceo!") y `…/warehouse/ui/ayuda/GuiaPdf.kt:13` (archivo `"Almaceo_Guia_Rapida.pdf"`) (FR-003)
+- [X] T010 [P] [US1] `…/warehouse/ui/configuracion/ConfiguracionScreen.kt` líneas 146, 163, 178 y 225: "Almacea" → "Almaceo". **No** tocar `DASHBOARD_URL` (línea 51, excepción de FR-003) (FR-003)
+- [X] T011 [P] [US1] `…/warehouse/ui/movimientos/MovimientosScreen.kt` (líneas 419, 423) y `…/warehouse/ui/productos/ProductosListScreen.kt` (líneas 683, 733, 809): "Almacea" → "Almaceo" (FR-003)
+- [X] T012 [P] [US1] `…/warehouse/ui/alertas/AlertasScreen.kt:142`, `…/warehouse/ui/reportar/ReportarErrorScreen.kt` (líneas 261, 268) y `…/warehouse/ui/plan/AvisoPlanBanner.kt:23`: "Almacea" → "Almaceo" (FR-003)
+- [X] T013 [US1] Correr `./gradlew testDebugUnitTest --tests "cl.storeflow.warehouse.constitucion.*"` → verde. Además, `git grep -n -i "almacea" -- app/src` debe devolver 0 resultados fuera de `app/src/test` (SC-002, SC-003)
 
 **Checkpoint**: la marca visible está completa. Se puede commitear (`feat(brand): rename user-facing Almacea to Almaceo`).
 

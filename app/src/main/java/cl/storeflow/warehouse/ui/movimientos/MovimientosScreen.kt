@@ -416,11 +416,11 @@ private fun MovimientoDialog(
                                         "eso cada ENTRADA de stock pide su propia fecha de vencimiento.\n\n" +
                                         "Cada entrada crea un lote independiente. Si haces dos entradas del " +
                                         "mismo producto en fechas distintas, pueden tener vencimientos " +
-                                        "distintos. En la salida, Almacea descuenta automáticamente del " +
+                                        "distintos. En la salida, Almaceo descuenta automáticamente del " +
                                         "lote que vence primero (FEFO), sin que tengas que elegir cuál.",
                                     ejemplo = "Entrada del lunes: 20 unidades, vencen el 15/08. Entrada del " +
                                         "jueves: 15 unidades, vencen el 20/08. Si sacas 25 unidades, " +
-                                        "Almacea usa las 20 del lote del 15/08 primero y completa con " +
+                                        "Almaceo usa las 20 del lote del 15/08 primero y completa con " +
                                         "5 del lote del 20/08."
                                 )
                                 TextButton(onClick = { mostrarDatePicker = true }, enabled = !cargando) {

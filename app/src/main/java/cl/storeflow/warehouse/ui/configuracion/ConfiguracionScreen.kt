@@ -47,7 +47,7 @@ import cl.storeflow.warehouse.ui.theme.OscuridadId
 import cl.storeflow.warehouse.ui.theme.PaletaAcento
 import cl.storeflow.warehouse.ui.theme.PaletaId
 
-// Dominio del dashboard web: fuera del rebrand (specs/003-rebrand-almacea, S-1).
+// Dominio del dashboard web: fuera del rebrand (specs/004-rebrand-almaceo, excepción de FR-003).
 private const val DASHBOARD_URL = "https://storeflow-dashboard-bice.vercel.app"
 
 @OptIn(ExperimentalMaterial3Api::class)
@@ -143,7 +143,7 @@ fun ConfiguracionScreen(
                 SeccionLabel("Dashboard web", modifier = Modifier.weight(1f))
                 BotonAyuda(
                     titulo = "Dashboard Web",
-                    explicacion = "Almacea tiene un panel web complementario donde puedes ver tu " +
+                    explicacion = "Almaceo tiene un panel web complementario donde puedes ver tu " +
                         "inventario desde cualquier computador con navegador.\n\n" +
                         "El dashboard web es de solo lectura: puedes consultar stock, ver alertas y " +
                         "revisar movimientos, pero no puedes crear ni modificar datos (eso se hace " +
@@ -160,7 +160,7 @@ fun ConfiguracionScreen(
                     titulo = "Compartir Dashboard",
                     subtitulo = "Enviar el enlace del panel web por WhatsApp, email u otro",
                     onClick = {
-                        val texto = "Accede al panel de inventario de Almacea desde tu PC:\n$DASHBOARD_URL"
+                        val texto = "Accede al panel de inventario de Almaceo desde tu PC:\n$DASHBOARD_URL"
                         val intent = Intent(Intent.ACTION_SEND).apply {
                             type = "text/plain"
                             putExtra(Intent.EXTRA_TEXT, texto)
@@ -175,7 +175,7 @@ fun ConfiguracionScreen(
                 SeccionLabel("Apariencia", modifier = Modifier.weight(1f))
                 BotonAyuda(
                     titulo = "Personalizar apariencia",
-                    explicacion = "Puedes personalizar cómo se ve Almacea con dos controles " +
+                    explicacion = "Puedes personalizar cómo se ve Almaceo con dos controles " +
                         "independientes:\n\n" +
                         "• Paleta de colores: cambia los colores de acento de la app. Forja (ámbar " +
                         "cálido), Planta (verde industrial), o Búnker (cyan técnico).\n\n" +
@@ -222,7 +222,7 @@ fun ConfiguracionScreen(
                         )
                         Spacer(Modifier.width(12.dp))
                         Column(modifier = Modifier.weight(1f)) {
-                            Text(text = "Guía rápida de Almacea", style = MaterialTheme.typography.bodyLarge)
+                            Text(text = "Guía rápida de Almaceo", style = MaterialTheme.typography.bodyLarge)
                             Text(
                                 text = "PDF con toda la documentación de la app",
                                 style = MaterialTheme.typography.bodySmall,
